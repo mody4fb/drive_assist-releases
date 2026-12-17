@@ -1,5 +1,5 @@
-Drive Assist - 2026-12-17 10:52 UTC
-Commit: 8e1cd86
+Drive Assist - 2026-12-17 12:04 UTC
+Commit: da9c969
 
 Recent changes:
-- Point in-app update at the public release channel
+- Add read-only cluster probe and battery/km on the cluster
