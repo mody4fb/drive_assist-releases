@@ -1,5 +1,5 @@
-Drive Assist - 2026-12-17 10:28 UTC
-Commit: 18db155
+Drive Assist - 2026-12-17 10:52 UTC
+Commit: 8e1cd86
 
 Recent changes:
-- Pin CarLink signing certificate
+- Point in-app update at the public release channel
