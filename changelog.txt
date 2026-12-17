@@ -1,5 +1,5 @@
-Drive Assist - 2026-12-17 12:04 UTC
-Commit: da9c969
+Drive Assist - 2026-12-17 13:19 UTC
+Commit: 4193b80
 
 Recent changes:
-- Add read-only cluster probe and battery/km on the cluster
+- Upload probe reports to the public releases repository
