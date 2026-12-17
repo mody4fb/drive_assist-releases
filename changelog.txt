@@ -1,5 +1,5 @@
-Drive Assist - 2026-12-17 13:19 UTC
-Commit: 4193b80
+Drive Assist - 2026-12-17 13:26 UTC
+Commit: 42c18bf
 
 Recent changes:
-- Upload probe reports to the public releases repository
+- Take the reports key from a file on a USB stick
