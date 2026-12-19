@@ -1,5 +1,5 @@
-Drive Assist - 2026-12-19 07:57 UTC
-Commit: 544b3ee
+Drive Assist - 2026-12-19 08:29 UTC
+Commit: 7fb8e60
 
 Recent changes:
-- Keep the battery and km on the cluster with no music (test switch)
+- Keep the battery and km on the cluster while real music plays
