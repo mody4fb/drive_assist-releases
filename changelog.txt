@@ -1,5 +1,5 @@
-Drive Assist - 2026-12-19 10:13 UTC
-Commit: 276bfd8
+Drive Assist - 2026-12-19 11:03 UTC
+Commit: 41573c9
 
 Recent changes:
-- Cluster info: choose when it shows and what shows with a song
+- Side camera: live right / left camera from the floating card
