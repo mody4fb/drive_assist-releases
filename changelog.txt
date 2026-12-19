@@ -1,5 +1,5 @@
-Drive Assist - 2026-12-19 08:29 UTC
-Commit: 7fb8e60
+Drive Assist - 2026-12-19 10:13 UTC
+Commit: 276bfd8
 
 Recent changes:
-- Keep the battery and km on the cluster while real music plays
+- Cluster info: choose when it shows and what shows with a song
