@@ -1,5 +1,5 @@
-Drive Assist - 2026-12-19 16:08 UTC
-Commit: ff35ae0
+Drive Assist - 2026-12-19 16:51 UTC
+Commit: 3703108
 
 Recent changes:
-- Cameras on the car's home screen: widget and four icons
+- Remove the cluster info feature
